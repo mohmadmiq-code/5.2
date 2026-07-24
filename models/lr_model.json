@@ -1,0 +1,56 @@
+{
+  "version": "5.2.1",
+  "model": "logistic_regression_light",
+  "chapter": "5",
+  "lesson": "5.2",
+  "features": [
+    "difficulty",
+    "attempts_count",
+    "used_help",
+    "time_spent_sec",
+    "showed_solution",
+    "bkt_mastery"
+  ],
+  "feature_scaling": {
+    "difficulty": "easy=0, medium=0.5, hard=1",
+    "attempts_count": "attempts minus one",
+    "time_spent_sec": "clipped to 300 and divided by 300"
+  },
+  "weights": {
+    "bias": -0.25,
+    "difficulty": -0.35,
+    "attempts_count": -0.2,
+    "used_help": -0.3,
+    "time_spent_sec": 0.12,
+    "showed_solution": -0.4,
+    "bkt_mastery": 1.8
+  },
+  "supported_skills": [
+    "counting_multiplication_rule",
+    "counting_addition_rule",
+    "permutation_roles",
+    "combination_committee",
+    "multi_group_combinations",
+    "multi_group_permutations",
+    "perm_comb_distinction",
+    "multiplication_rule_across_groups",
+    "complete_permutation_distinct",
+    "linear_arrangement",
+    "circular_permutation",
+    "distinguish_linear_circular",
+    "factorial_computation",
+    "rotation_equivalence",
+    "arrangement_with_replacement",
+    "arrangement_without_replacement",
+    "code_vs_number",
+    "leading_zero_restriction",
+    "restricted_digit_arrangement",
+    "multiplication_rule_for_positions",
+    "complete_permutation_indistinguishable",
+    "identify_repeated_elements",
+    "count_letter_multiplicities",
+    "repeated_factorial_denominator",
+    "factorial_simplification",
+    "distinguish_distinct_indistinguishable"
+  ]
+}
